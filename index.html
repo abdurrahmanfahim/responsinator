@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ResponsiveTester - Test Your Website on All Devices</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="logo">ResponsiveTester</h1>
+            <p class="tagline">Test your website's responsiveness across all devices</p>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <div class="url-input-section">
+                <div class="input-group">
+                    <input type="url" id="urlInput" placeholder="Enter website URL (e.g., https://example.com)" class="url-input">
+                    <button id="testBtn" class="test-btn">Test Website</button>
+                </div>
+            </div>
+
+            <div class="devices-grid" id="devicesGrid">
+                <div class="device-container mobile">
+                    <div class="device-info">
+                        <h3>Mobile Portrait</h3>
+                        <span>375 × 667px</span>
+                    </div>
+                    <div class="device-screen">
+                        <iframe id="mobileFrame" src="about:blank"></iframe>
+                    </div>
+                </div>
+
+                <div class="device-container mobile-landscape">
+                    <div class="device-info">
+                        <h3>Mobile Landscape</h3>
+                        <span>667 × 375px</span>
+                    </div>
+                    <div class="device-screen">
+                        <iframe id="mobileLandscapeFrame" src="about:blank"></iframe>
+                    </div>
+                </div>
+
+                <div class="device-container tablet">
+                    <div class="device-info">
+                        <h3>Tablet Portrait</h3>
+                        <span>768 × 1024px</span>
+                    </div>
+                    <div class="device-screen">
+                        <iframe id="tabletFrame" src="about:blank"></iframe>
+                    </div>
+                </div>
+
+                <div class="device-container tablet-landscape">
+                    <div class="device-info">
+                        <h3>Tablet Landscape</h3>
+                        <span>1024 × 768px</span>
+                    </div>
+                    <div class="device-screen">
+                        <iframe id="tabletLandscapeFrame" src="about:blank"></iframe>
+                    </div>
+                </div>
+
+                <div class="device-container laptop">
+                    <div class="device-info">
+                        <h3>Laptop</h3>
+                        <span>1366 × 768px</span>
+                    </div>
+                    <div class="device-screen">
+                        <iframe id="laptopFrame" src="about:blank"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
